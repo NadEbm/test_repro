@@ -1,1 +1,17 @@
-
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated publication."
+title: "Your Repository or Project Title"
+authors:
+  - family-names: "Your Last Name"
+    given-names: "Your First Name"
+    orcid: "https://orcid.org"  # optional
+doi: "10.xxxx/xxxxxx"
+url: "https://github.com"
+preferred-citation:
+  type: article   # or dataset / software / book
+  title: "Title of Your Published Paper or Dataset"
+  authors:
+    - family-names: "Your Last Name"
+      given-names: "Your First Name"
+  doi: "10.xxxx/xxxxxx"
+  year: 2026
