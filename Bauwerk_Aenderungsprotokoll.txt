@@ -1,0 +1,119 @@
+=================================================================
+ÄNDERUNGS-PROTOKOLL FÜR DATEI: Bauwerk.xlsx
+Datum der Verarbeitung: 2026-10-07 19:29:51
+=================================================================
+
+1. SPALTEN-GEGENÜBERSTELLUNG
+-----------------------------------------------------------------
+                 Excel_Originalname                Nach_Spaltenmapping
+ Bezeichnung                        Bezeichnung                       
+ Strang                             Strang                            
+ Postzahl_des_Wasserbuches          Postzahl_des_Wasserbuches         
+ Eigentuemer                        Eigentuemer                       
+ Betreiber                          Betreiber                         
+ Zugaenglichkeit_im_Gelaende        Zugaenglichkeit_im_Gelaende       
+ Entwaesserungsart                  Entwaesserungsart                 
+ Vermessung_durch                   Vermessung_durch                  
+ Deckelhoehe_mueA                   Deckelhoehe_mueA                  
+ Deckelhoehe_Status                 Deckelhoehe_Status                
+ Datum_Vermessung_Deckelhoehe       Datum_Vermessung_Deckelhoehe      
+ Abstichmessung_durch               Abstichmessung_durch              
+ Datum_Aufnahme_Abstich             Datum_Aufnahme_Abstich            
+ Abstich_m                          Abstich_m                         
+ Sohlhoehe_mueA                     Sohlhoehe_mueA                    
+ Form_Bauwerk                       Form_Bauwerk                      
+ Material_Bauwerk                   Material_Bauwerk                  
+ Durchmesser_Laenge_Bauwerk_m       Durchmesser_Laenge_Bauwerk_m      
+ Breite_Bauwerk_m                   Breite_Bauwerk_m                  
+ Eingebaut_durch                    Eingebaut_durch                   
+ Baujahr                            Baujahr                           
+ Bauwerkstyp                        Bauwerkstyp                       
+ Datum_letzte_Dichtheitspruefung    Datum_letzte_Dichtheitspruefung   
+ Ergebnis_letzte_Dichtheitspruefung Ergebnis_letzte_Dichtheitspruefung
+ KG_Nummer                          KG_Nummer                         
+ Katastralgemeinde                  Katastralgemeinde                 
+ Strasse                            Strasse                           
+ Bemerkung_28                       Bemerkung_28                      
+ Bauabschnitt                       Bauabschnitt                      
+ Bauabschnitt_LIS                   Bauabschnitt_LIS                  
+ Bearbeitung_LIS                    Bearbeitung_LIS                   
+ Datum_LIS                          Datum_LIS                         
+ Dateipfad                          Dateipfad                         
+ Dateiname                          Dateiname                         
+ Hyperlink                          Hyperlink                         
+ Bemerkung_36                       Bemerkung_36                      
+                  Status_in_Masterstruktur
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ FEHLT (Nicht in Masterspalten definiert!)
+ VORHANDEN (Wird behalten)                
+ FEHLT (Nicht in Masterspalten definiert!)
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ VORHANDEN (Wird behalten)                
+ FEHLT (Nicht in Masterspalten definiert!)
+
+
+Achtung: Folgende Spalten konnten nicht zugeordnet werden, enthalten aber Daten. Sie wurden hinten angestellt:
+- Bemerkung_28 (bereinigt: Bemerkung_28)
+- Bauabschnitt_LIS (bereinigt: Bauabschnitt_LIS)
+- Bemerkung_36 (bereinigt: Bemerkung_36)
+Diese unzulässigen Spalten wurden am Ende beibehalten, um Datenverlust zu vermeiden.
+
+
+2. DETAILLIERTE ZELLÄNDERUNGEN (WERTKORREKTUREN)
+-----------------------------------------------------------------
+✅ Replikate-Check: Keine mehrfach existierenden Bezeichnungen in den gültigen Zeilen gefunden.
+-----------------------------------------------------------------
+
+Leitung/Objekt [GAVTKPW1]:
+  - [Vermessung_durch]: 'DI Ebm ZT GmbH, Krems' -> 'Dipl. Ing. Ebm ZT GmbH, Krems'
+  - [Datum_Vermessung_Deckelhoehe]: '1772582400' -> '2026-03-04'
+  - [Sohlhoehe_mueA]: '254.6' -> '254.60'
+  - [Durchmesser_Laenge_Bauwerk_m]: '5.4' -> '5.40'
+  - [Breite_Bauwerk_m]: '2.4' -> '2.40'
+  - [Strasse]: 'Feldweg' -> 'Feldgasse'
+  - [Bearbeitung_LIS]: 'DI Ebm ZT GmbH, Krems' -> 'Dipl. Ing. Ebm ZT GmbH, Krems'
+  - [Datum_LIS]: '1787097600' -> '2026-08-19'
+
+Leitung/Objekt [GAVBW2]:
+  - [Deckelhoehe_mueA]: '259.4' -> '259.40'
+  - [Datum_Vermessung_Deckelhoehe]: '841536000' -> '1996-09-01'
+  - [Abstich_m]: '2' -> '2.00'
+  - [Sohlhoehe_mueA]: '257.4' -> '257.40'
+  - [Durchmesser_Laenge_Bauwerk_m]: '5.9' -> '5.90'
+  - [Breite_Bauwerk_m]: '4.1' -> '4.10'
+  - [Strasse]: 'Feldweg' -> 'Feldgasse'
+  - [Bearbeitung_LIS]: 'DI Ebm ZT GmbH, Krems' -> 'Dipl. Ing. Ebm ZT GmbH, Krems'
+  - [Datum_LIS]: '1787097600' -> '2026-08-19'
+
+=================================================================
+🏁 ÄNDERUNGSPROTOKOLL ERFOLGREICH BEENDET AM: 2026-10-07 19:29:51
+=================================================================
