@@ -94,25 +94,9 @@ Diese unzulässigen Spalten wurden am Ende beibehalten, um Datenverlust zu verme
 -----------------------------------------------------------------
 
 Leitung/Objekt [GAVTKPW1]:
-  - [Vermessung_durch]: 'DI Ebm ZT GmbH, Krems' -> 'Dipl. Ing. Ebm ZT GmbH, Krems'
-  - [Datum_Vermessung_Deckelhoehe]: '1772582400' -> '2026-03-04'
-  - [Sohlhoehe_mueA]: '254.6' -> '254.60'
-  - [Durchmesser_Laenge_Bauwerk_m]: '5.4' -> '5.40'
-  - [Breite_Bauwerk_m]: '2.4' -> '2.40'
-  - [Strasse]: 'Feldweg' -> 'Feldgasse'
-  - [Bearbeitung_LIS]: 'DI Ebm ZT GmbH, Krems' -> 'Dipl. Ing. Ebm ZT GmbH, Krems'
-  - [Datum_LIS]: '1787097600' -> '2026-08-19'
+ 
 
 Leitung/Objekt [GAVBW2]:
-  - [Deckelhoehe_mueA]: '259.4' -> '259.40'
-  - [Datum_Vermessung_Deckelhoehe]: '841536000' -> '1996-09-01'
-  - [Abstich_m]: '2' -> '2.00'
-  - [Sohlhoehe_mueA]: '257.4' -> '257.40'
-  - [Durchmesser_Laenge_Bauwerk_m]: '5.9' -> '5.90'
-  - [Breite_Bauwerk_m]: '4.1' -> '4.10'
-  - [Strasse]: 'Feldweg' -> 'Feldgasse'
-  - [Bearbeitung_LIS]: 'DI Ebm ZT GmbH, Krems' -> 'Dipl. Ing. Ebm ZT GmbH, Krems'
-  - [Datum_LIS]: '1787097600' -> '2026-08-19'
 
 =================================================================
 🏁 ÄNDERUNGSPROTOKOLL ERFOLGREICH BEENDET AM: 2026-10-07 19:29:51
